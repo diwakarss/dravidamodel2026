@@ -63,6 +63,8 @@ export const BudgetSchema = z
   .object({
     crore: z.number().nullable(),
     notes: z.string().nullable().optional(),
+    // Id of the project whose budget already includes this one, so totals count it once
+    countedIn: z.string().optional(),
   })
   .nullable();
 

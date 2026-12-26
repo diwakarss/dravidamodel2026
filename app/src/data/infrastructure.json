@@ -70,7 +70,8 @@
       "status": "Ongoing",
       "budget": {
         "crore": 63246,
-        "notes": "Phase II total ₹63246 crore for all 3 corridors"
+        "notes": "Phase II total ₹63246 crore for all 3 corridors",
+        "countedIn": "CMRL-P2-C3"
       },
       "timeline": {
         "startYear": 2021,
@@ -118,7 +119,8 @@
       "status": "Ongoing",
       "budget": {
         "crore": 63246,
-        "notes": "Phase II total ₹63246 crore for all 3 corridors"
+        "notes": "Phase II total ₹63246 crore for all 3 corridors",
+        "countedIn": "CMRL-P2-C3"
       },
       "timeline": {
         "startYear": 2021,
@@ -1686,7 +1688,8 @@
       "status": "Ongoing",
       "budget": {
         "crore": 3444,
-        "notes": "46 projects (45 completed)"
+        "notes": "46 projects (45 completed)",
+        "countedIn": "SMART-CITIES-TN"
       },
       "timeline": {
         "startYear": 2021,
@@ -1730,7 +1733,8 @@
       "status": "Completed",
       "budget": {
         "crore": 1000,
-        "notes": "Smart Cities Mission allocation: ₹490cr Union + ₹500cr state/ULB (50-50 split)"
+        "notes": "Smart Cities Mission allocation: ₹490cr Union + ₹500cr state/ULB (50-50 split)",
+        "countedIn": "SMART-CITIES-TN"
       },
       "timeline": {
         "startYear": 2021,
@@ -1774,7 +1778,8 @@
       "status": "Ongoing",
       "budget": {
         "crore": 1000,
-        "notes": "Smart Cities Mission allocation: ₹490cr Union + ₹500cr state/ULB (50-50 split)"
+        "notes": "Smart Cities Mission allocation: ₹490cr Union + ₹500cr state/ULB (50-50 split)",
+        "countedIn": "SMART-CITIES-TN"
       },
       "timeline": {
         "startYear": 2021,
@@ -1818,7 +1823,8 @@
       "status": "Ongoing",
       "budget": {
         "crore": 944,
-        "notes": "₹944cr outlay"
+        "notes": "₹944cr outlay",
+        "countedIn": "SMART-CITIES-TN"
       },
       "timeline": {
         "startYear": 2021,
@@ -1862,7 +1868,8 @@
       "status": "Ongoing",
       "budget": {
         "crore": 1000,
-        "notes": "Smart Cities Mission allocation: ₹490cr Union + ₹500cr state/ULB (50-50 split)"
+        "notes": "Smart Cities Mission allocation: ₹490cr Union + ₹500cr state/ULB (50-50 split)",
+        "countedIn": "SMART-CITIES-TN"
       },
       "timeline": {
         "startYear": 2021,
@@ -1906,7 +1913,8 @@
       "status": "Ongoing",
       "budget": {
         "crore": 1000,
-        "notes": "Smart Cities Mission allocation: ₹490cr Union + ₹500cr state/ULB (50-50 split)"
+        "notes": "Smart Cities Mission allocation: ₹490cr Union + ₹500cr state/ULB (50-50 split)",
+        "countedIn": "SMART-CITIES-TN"
       },
       "timeline": {
         "startYear": 2021,
@@ -1950,7 +1958,8 @@
       "status": "Ongoing",
       "budget": {
         "crore": 1000,
-        "notes": "Smart Cities Mission allocation: ₹490cr Union + ₹500cr state/ULB (50-50 split)"
+        "notes": "Smart Cities Mission allocation: ₹490cr Union + ₹500cr state/ULB (50-50 split)",
+        "countedIn": "SMART-CITIES-TN"
       },
       "timeline": {
         "startYear": 2021,
@@ -1994,7 +2003,8 @@
       "status": "Ongoing",
       "budget": {
         "crore": 1000,
-        "notes": "Smart Cities Mission allocation: ₹490cr Union + ₹500cr state/ULB (50-50 split)"
+        "notes": "Smart Cities Mission allocation: ₹490cr Union + ₹500cr state/ULB (50-50 split)",
+        "countedIn": "SMART-CITIES-TN"
       },
       "timeline": {
         "startYear": 2021,
@@ -2038,7 +2048,8 @@
       "status": "Ongoing",
       "budget": {
         "crore": 1000,
-        "notes": "Smart Cities Mission allocation: ₹490cr Union + ₹500cr state/ULB (50-50 split)"
+        "notes": "Smart Cities Mission allocation: ₹490cr Union + ₹500cr state/ULB (50-50 split)",
+        "countedIn": "SMART-CITIES-TN"
       },
       "timeline": {
         "startYear": 2021,
@@ -2082,7 +2093,8 @@
       "status": "Ongoing",
       "budget": {
         "crore": 1000,
-        "notes": "Smart Cities Mission allocation: ₹490cr Union + ₹500cr state/ULB (50-50 split)"
+        "notes": "Smart Cities Mission allocation: ₹490cr Union + ₹500cr state/ULB (50-50 split)",
+        "countedIn": "SMART-CITIES-TN"
       },
       "timeline": {
         "startYear": 2021,
@@ -2682,7 +2694,8 @@
       "status": "Completed",
       "budget": {
         "crore": 1035.51,
-        "notes": "TNUDP-III project"
+        "notes": "TNUDP-III project",
+        "countedIn": "UGS-22TOWNS"
       },
       "timeline": {
         "startYear": 2019,
@@ -2726,7 +2739,8 @@
       "status": "Completed",
       "budget": {
         "crore": 1035.51,
-        "notes": "TNUDP-III project"
+        "notes": "TNUDP-III project",
+        "countedIn": "UGS-22TOWNS"
       },
       "timeline": {
         "startYear": 2019,
@@ -2770,7 +2784,8 @@
       "status": "Completed",
       "budget": {
         "crore": 1035.51,
-        "notes": "TNUDP-III project"
+        "notes": "TNUDP-III project",
+        "countedIn": "UGS-22TOWNS"
       },
       "timeline": {
         "startYear": 2019,
@@ -2814,7 +2829,8 @@
       "status": "Completed",
       "budget": {
         "crore": 1035.51,
-        "notes": "TNUDP-III project"
+        "notes": "TNUDP-III project",
+        "countedIn": "UGS-22TOWNS"
       },
       "timeline": {
         "startYear": 2019,
@@ -2858,7 +2874,8 @@
       "status": "Completed",
       "budget": {
         "crore": 1035.51,
-        "notes": "TNUDP-III project"
+        "notes": "TNUDP-III project",
+        "countedIn": "UGS-22TOWNS"
       },
       "timeline": {
         "startYear": 2019,
@@ -2902,7 +2919,8 @@
       "status": "Completed",
       "budget": {
         "crore": 1035.51,
-        "notes": "TNUDP-III project"
+        "notes": "TNUDP-III project",
+        "countedIn": "UGS-22TOWNS"
       },
       "timeline": {
         "startYear": 2019,
@@ -2946,7 +2964,8 @@
       "status": "Completed",
       "budget": {
         "crore": 1035.51,
-        "notes": "TNUDP-III project"
+        "notes": "TNUDP-III project",
+        "countedIn": "UGS-22TOWNS"
       },
       "timeline": {
         "startYear": 2019,
@@ -2990,7 +3009,8 @@
       "status": "Completed",
       "budget": {
         "crore": 1035.51,
-        "notes": "TNUDP-III project"
+        "notes": "TNUDP-III project",
+        "countedIn": "UGS-22TOWNS"
       },
       "timeline": {
         "startYear": 2019,
@@ -3034,7 +3054,8 @@
       "status": "Completed",
       "budget": {
         "crore": 1035.51,
-        "notes": "TNUDP-III project"
+        "notes": "TNUDP-III project",
+        "countedIn": "UGS-22TOWNS"
       },
       "timeline": {
         "startYear": 2019,
@@ -3078,7 +3099,8 @@
       "status": "Completed",
       "budget": {
         "crore": 1035.51,
-        "notes": "TNUDP-III project"
+        "notes": "TNUDP-III project",
+        "countedIn": "UGS-22TOWNS"
       },
       "timeline": {
         "startYear": 2019,
@@ -3122,7 +3144,8 @@
       "status": "Completed",
       "budget": {
         "crore": 4000,
-        "notes": "Part of 11-college program; ₹2145cr Union + rest TN govt"
+        "notes": "Part of 11-college program; ₹2145cr Union + rest TN govt",
+        "countedIn": "MEDICAL-COLLEGES-11"
       },
       "timeline": {
         "startYear": 2019,
@@ -3166,7 +3189,8 @@
       "status": "Completed",
       "budget": {
         "crore": 4000,
-        "notes": "Part of 11-college program; ₹2145cr Union + rest TN govt"
+        "notes": "Part of 11-college program; ₹2145cr Union + rest TN govt",
+        "countedIn": "MEDICAL-COLLEGES-11"
       },
       "timeline": {
         "startYear": 2019,
@@ -3210,7 +3234,8 @@
       "status": "Completed",
       "budget": {
         "crore": 4000,
-        "notes": "Part of 11-college program; ₹2145cr Union + rest TN govt"
+        "notes": "Part of 11-college program; ₹2145cr Union + rest TN govt",
+        "countedIn": "MEDICAL-COLLEGES-11"
       },
       "timeline": {
         "startYear": 2019,
@@ -3254,7 +3279,8 @@
       "status": "Completed",
       "budget": {
         "crore": 4000,
-        "notes": "Part of 11-college program; ₹2145cr Union + rest TN govt"
+        "notes": "Part of 11-college program; ₹2145cr Union + rest TN govt",
+        "countedIn": "MEDICAL-COLLEGES-11"
       },
       "timeline": {
         "startYear": 2019,
@@ -3298,7 +3324,8 @@
       "status": "Completed",
       "budget": {
         "crore": 4000,
-        "notes": "Part of 11-college program; ₹2145cr Union + rest TN govt"
+        "notes": "Part of 11-college program; ₹2145cr Union + rest TN govt",
+        "countedIn": "MEDICAL-COLLEGES-11"
       },
       "timeline": {
         "startYear": 2019,
@@ -3342,7 +3369,8 @@
       "status": "Completed",
       "budget": {
         "crore": 4000,
-        "notes": "Part of 11-college program; ₹2145cr Union + rest TN govt"
+        "notes": "Part of 11-college program; ₹2145cr Union + rest TN govt",
+        "countedIn": "MEDICAL-COLLEGES-11"
       },
       "timeline": {
         "startYear": 2019,
@@ -3386,7 +3414,8 @@
       "status": "Completed",
       "budget": {
         "crore": 4000,
-        "notes": "Part of 11-college program; ₹2145cr Union + rest TN govt"
+        "notes": "Part of 11-college program; ₹2145cr Union + rest TN govt",
+        "countedIn": "MEDICAL-COLLEGES-11"
       },
       "timeline": {
         "startYear": 2019,
@@ -3430,7 +3459,8 @@
       "status": "Completed",
       "budget": {
         "crore": 4000,
-        "notes": "Part of 11-college program; ₹2145cr Union + rest TN govt"
+        "notes": "Part of 11-college program; ₹2145cr Union + rest TN govt",
+        "countedIn": "MEDICAL-COLLEGES-11"
       },
       "timeline": {
         "startYear": 2019,
@@ -5738,7 +5768,8 @@
       "status": "Completed",
       "budget": {
         "crore": 9.67,
-        "notes": "International standard hockey stadium"
+        "notes": "International standard hockey stadium",
+        "countedIn": "HOCKEY-STADIUM-COIMBATORE"
       },
       "timeline": {
         "startYear": 2021,
@@ -6362,7 +6393,8 @@
       "status": "Completed",
       "budget": {
         "crore": 115,
-        "notes": "6-story 400-bed hospital"
+        "notes": "6-story 400-bed hospital",
+        "countedIn": "TAMBARAM-DISTRICT-HOSPITAL"
       },
       "timeline": {
         "startYear": 2021,
@@ -7205,7 +7237,8 @@
       "status": "Completed",
       "budget": {
         "crore": 408,
-        "notes": null
+        "notes": null,
+        "countedIn": "TRICHY-BUS-TERMINUS"
       },
       "timeline": {
         "startYear": 2022,
@@ -7397,7 +7430,8 @@
       "status": "Completed",
       "budget": {
         "crore": 330,
-        "notes": "Joint venture of TIDCO and ELCOT"
+        "notes": "Joint venture of TIDCO and ELCOT",
+        "countedIn": "TIDEL-PATTABIRAM"
       },
       "timeline": {
         "startYear": 2020,
@@ -7655,7 +7689,8 @@
       "status": "Completed",
       "budget": {
         "crore": 208.5,
-        "notes": "Phase 1; Future expansion to 165 acres"
+        "notes": "Phase 1; Future expansion to 165 acres",
+        "countedIn": "SEMMOZHI-POONGA-CBE"
       },
       "timeline": {
         "startYear": 2023,
@@ -8105,7 +8140,8 @@
       "status": "Completed",
       "budget": {
         "crore": 128.94,
-        "notes": "Also referred to as Rs 129 crore Integrated Truck Terminal"
+        "notes": "Also referred to as Rs 129 crore Integrated Truck Terminal",
+        "countedIn": "TRICHY-TRUCK-TERMINAL"
       },
       "timeline": {
         "startYear": 2022,
@@ -9758,7 +9794,8 @@
       "status": "Completed",
       "budget": {
         "crore": 18.42,
-        "notes": "Public Works Department project"
+        "notes": "Public Works Department project",
+        "countedIn": "KEEZHADI-MUSEUM"
       },
       "timeline": {
         "startYear": 2022,
@@ -9963,7 +10000,8 @@
       "status": "Completed",
       "budget": {
         "crore": 4191,
-        "notes": "New medical college infrastructure across Tamil Nadu"
+        "notes": "New medical college infrastructure across Tamil Nadu",
+        "countedIn": "MEDICAL-COLLEGES-11"
       },
       "timeline": {
         "startYear": 2021,

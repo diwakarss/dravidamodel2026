@@ -29,8 +29,19 @@ try {
     process.exit(1);
   }
 
+  const byId = new Map(result.data.projects.map((p) => [p.id, p]));
+  for (const p of result.data.projects) {
+    const parentId = p.budget?.countedIn;
+    if (!parentId) continue;
+    const parent = byId.get(parentId);
+    if (!parent?.budget?.crore || parent.budget.countedIn) {
+      console.error(`\n❌ ${p.id}: countedIn "${parentId}" must be a project with its own counted budget`);
+      process.exit(1);
+    }
+  }
+
   const totalBudget = result.data.projects.reduce(
-    (s, p) => s + (p.budget?.crore ?? 0),
+    (s, p) => s + (p.budget?.countedIn ? 0 : (p.budget?.crore ?? 0)),
     0
   );
 

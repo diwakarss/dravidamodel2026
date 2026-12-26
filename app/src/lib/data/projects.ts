@@ -59,7 +59,8 @@ export function getStats(): Stats {
 
   for (const p of projects) {
     byStatus[p.status]++;
-    const budget = p.budget?.crore ?? 0;
+    // A budget shared by several projects is counted once, on the parent project
+    const budget = p.budget?.countedIn ? 0 : (p.budget?.crore ?? 0);
     totalBudget += budget;
     if (p.status === "Completed") {
       completedBudget += budget;
