@@ -1,5 +1,8 @@
 import type { Project } from "../schemas/project";
 
+// 1 lakh crore = 1,00,000 crore
+const CRORE_PER_LAKH_CRORE = 100000;
+
 export function formatBudget(
   budget: Project["budget"],
   locale: string
@@ -8,9 +11,9 @@ export function formatBudget(
     return locale === "ta" ? "தரவு இல்லை" : "Data not available";
   }
 
-  // Format in lakhs crore for very large amounts
-  if (budget.crore >= 10000) {
-    return `₹${(budget.crore / 100).toFixed(0)}L Cr`;
+  // Format in lakh crore for very large amounts
+  if (budget.crore >= CRORE_PER_LAKH_CRORE) {
+    return `₹${(budget.crore / CRORE_PER_LAKH_CRORE).toFixed(2)}L Cr`;
   }
   // Format with comma separators
   return `₹${budget.crore.toLocaleString("en-IN")} Cr`;
@@ -58,10 +61,10 @@ export function formatStatus(
 }
 
 export function formatBudgetCompact(crore: number): string {
-  if (crore >= 10000) {
-    return `₹${(crore / 10000).toFixed(2)}L Cr`;
+  if (crore >= CRORE_PER_LAKH_CRORE) {
+    return `₹${(crore / CRORE_PER_LAKH_CRORE).toFixed(2)}L Cr`;
   }
-  return `₹${crore.toLocaleString("en-IN")} Cr`;
+  return `₹${Math.round(crore).toLocaleString("en-IN")} Cr`;
 }
 
 export function formatType(type: Project["type"], locale: string): string {
